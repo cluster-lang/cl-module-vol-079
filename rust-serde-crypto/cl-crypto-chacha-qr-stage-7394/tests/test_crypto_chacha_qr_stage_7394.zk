@@ -1,0 +1,10 @@
+// cl-crypto-chacha-qr-stage-7394: Test Suite
+import "../ccq_7394.zk"
+
+fn test_run():
+    res := chacha_qr_step_7394(1000, 2000)
+    if res != (3000 + 7394) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-crypto-chacha-qr-stage-7394!")

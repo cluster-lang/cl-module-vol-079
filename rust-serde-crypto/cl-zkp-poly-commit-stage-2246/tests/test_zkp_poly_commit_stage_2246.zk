@@ -1,0 +1,10 @@
+// cl-zkp-poly-commit-stage-2246: Test Suite
+import "../zpc_2246.zk"
+
+fn test_run():
+    res := field_mul_step_2246(7, 11, 101)
+    if res != (77 + 2246) % 101: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-zkp-poly-commit-stage-2246!")

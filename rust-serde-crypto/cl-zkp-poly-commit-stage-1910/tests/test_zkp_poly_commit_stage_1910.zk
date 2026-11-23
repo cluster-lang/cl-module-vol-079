@@ -1,0 +1,10 @@
+// cl-zkp-poly-commit-stage-1910: Test Suite
+import "../zpc_1910.zk"
+
+fn test_run():
+    res := field_mul_step_1910(7, 11, 101)
+    if res != (77 + 1910) % 101: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-zkp-poly-commit-stage-1910!")

@@ -1,0 +1,10 @@
+// cl-zkp-poly-commit-stage-403: Test Suite
+import "../zpc_403.zk"
+
+fn test_run():
+    res := field_mul_step_403(7, 11, 101)
+    if res != (77 + 403) % 101: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-zkp-poly-commit-stage-403!")

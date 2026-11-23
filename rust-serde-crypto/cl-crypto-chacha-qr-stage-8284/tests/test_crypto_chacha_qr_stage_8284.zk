@@ -1,0 +1,10 @@
+// cl-crypto-chacha-qr-stage-8284: Test Suite
+import "../ccq_8284.zk"
+
+fn test_run():
+    res := chacha_qr_step_8284(1000, 2000)
+    if res != (3000 + 8284) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-crypto-chacha-qr-stage-8284!")
